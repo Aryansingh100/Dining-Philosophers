@@ -18,3 +18,21 @@ int Left_neighbour(int i){
         return i - 1;
     }
 }
+
+// For figuring out the right neighbour's index
+int Right_neighbour(int i){
+    if (i == num - 1){
+        return 0;
+    }
+    else{
+        return i + 1;
+    }
+}
+
+// Check the state of the adjacent philosophers
+void check(int i){
+    if (activity[Left_neighbour(i)] != Eating
+        && activity[Right_neighbour(i) != Eating]){
+            activity[i] == Eating;
+        }
+}
