@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <pthread.h>
+#include <time.h>
+
+#define num 5
+#define Thinking 0
+#define Eating 1
+
+int activity[num];
+
+// For figuring out the left neighbour's index
+int Left_neighbour(int i){
+    if (i == 0){
+        return num - 1;
+    }
+    else{
+        return i - 1;
+    }
+}
